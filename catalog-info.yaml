@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ai-recommendation-engine-surface-2
+  title: ai-recommendation-engine-surface-2
+  description: Companion service that adapts AI Recommendation Engine results for the new product surface.
+  annotations:
+    github.com/project-slug: spotify-portal-public-demo/ai-recommendation-engine-surface-2
+    backstage.io/source-location: url:https://github.com/spotify-portal-public-demo/ai-recommendation-engine-surface-2
+  tags:
+    - kubecon
+    - scaffolder-demo
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/kubecon-squad
