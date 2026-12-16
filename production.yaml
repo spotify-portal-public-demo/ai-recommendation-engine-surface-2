@@ -1,0 +1,5 @@
+service: ai-recommendation-engine-surface-2
+owner: group:default/kubecon-squad
+environment: production
+replicas: 3
+readinessProbe: /health
